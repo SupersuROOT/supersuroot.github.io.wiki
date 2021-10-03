@@ -36,5 +36,5 @@
 7. 点击开始，接下来坐和放宽  
 8. 直到弹出这个界面，表明刷机成功  
 ![图2.6](https://github.com/SupersuROOT/supersuroot.github.io/blob/6159c7fce55b8629459823df021fcc9f3ebd2e4a/wiki_photo/2.6.png)  
-9.接下来进入设置，连续**点击系统版本**，输入密码`IFlyTekAiStudy2020`即可进入开发者模式
+9.接下来进入设置，连续**点击系统版本**，输入密码`IFlyTekAiStudy2020`即可进入开发者模式  
 10.接下来尽情玩吧~

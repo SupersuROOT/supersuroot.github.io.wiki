@@ -38,3 +38,10 @@
 ![图2.6](https://github.com/SupersuROOT/supersuroot.github.io/blob/6159c7fce55b8629459823df021fcc9f3ebd2e4a/wiki_photo/2.6.png)  
 9.接下来进入设置，连续**点击系统版本**，输入密码`IFlyTekAiStudy2020`即可进入开发者模式  
 10.接下来尽情玩吧~
+
+## 善后  
+刷机前**尽量备份**，备份教程见首页QA中的知乎教程  
+由于刷机后**管控平台**依然存在，所以在**未解决管控平台前一定不要开WIFI**！！！
+
+## 联系方式  
+邮箱：SuperSU-ROOT@outlook.com  

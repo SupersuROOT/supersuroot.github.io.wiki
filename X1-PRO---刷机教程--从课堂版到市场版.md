@@ -34,7 +34,7 @@
 ![图2.5](https://github.com/SupersuROOT/supersuroot.github.io/blob/f15a9a98070f8349aee3936ef37dd0b91d8c9453/wiki_photo/2.5.png)    
 6. 接着通过[四种9008的进入方法](https://github.com/SupersuROOT/supersuroot.github.io.wiki.git)将平板转至9008模式  
 7. 点击开始，接下来坐和放宽  
-8. 直到弹出这个界面，表明刷机成功  
+8. 直到弹出这个界面，表明刷机成功   
 ![图2.6](https://github.com/SupersuROOT/supersuroot.github.io/blob/6159c7fce55b8629459823df021fcc9f3ebd2e4a/wiki_photo/2.6.png)  
 9. 接下来进入设置，连续**点击系统版本**，输入密码`IFlyTekAiStudy2020`即可进入开发者模式  
 10. 接下来尽情玩吧~

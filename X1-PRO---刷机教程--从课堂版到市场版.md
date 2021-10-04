@@ -32,7 +32,7 @@
 ![图2.3](https://github.com/SupersuROOT/supersuroot.github.io/blob/f2f7e076908ce5ba63474f6bbe474d48591ac514/wiki_photo/2.3.png)   
 5. 完成安装后， 打开**高通9008刷指定分区..exe**  ；并按下图设置  
 ![图2.5](https://github.com/SupersuROOT/supersuroot.github.io/blob/f15a9a98070f8349aee3936ef37dd0b91d8c9453/wiki_photo/2.5.png)    
-6. 接着通过[四种9008的进入方法](https://github.com/SupersuROOT/supersuroot.github.io/wiki/%E5%A4%9A%E7%A7%8D9008%E7%9A%84%E8%BF%9B%E5%85%A5%E6%96%B9%E6%B3%95)将平板转至9008模式,并使用线连接平板与电脑
+6. 接着通过[四种9008的进入方法](https://github.com/SupersuROOT/supersuroot.github.io/wiki/%E5%A4%9A%E7%A7%8D9008%E7%9A%84%E8%BF%9B%E5%85%A5%E6%96%B9%E6%B3%95)将平板转至9008模式,并使用线连接平板与电脑  
 7. 点击开始，接下来坐和放宽  
 8. 直到弹出这个界面，表明刷机成功   
 ![图2.6](https://github.com/SupersuROOT/supersuroot.github.io/blob/6159c7fce55b8629459823df021fcc9f3ebd2e4a/wiki_photo/2.6.png)  

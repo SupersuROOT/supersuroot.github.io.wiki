@@ -1,7 +1,7 @@
 Welcome to the [supersuroot.github.io](supersuroot.github.io) wiki!  
 欢迎来到X1 PRO研究站的wiki！  
-本站的教程会不定期持续更新~
-欢迎支持！
+本站的教程会不定期持续更新~  
+欢迎支持！  
 
 ## 目录  
 ### 1.[9008的多种进入方法](https://github.com/SupersuROOT/supersuroot.github.io/wiki/%E5%A4%9A%E7%A7%8D9008%E7%9A%84%E8%BF%9B%E5%85%A5%E6%96%B9%E6%B3%95)

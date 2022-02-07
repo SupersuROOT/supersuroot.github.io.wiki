@@ -1,6 +1,6 @@
 Welcome to the [supersuroot.github.io](supersuroot.github.io) wiki!  
 欢迎来到X1 PRO研究站的wiki！  
-已停止更新。  
+更新日期待定。
 欢迎支持！  
 
 ## 目录  
